@@ -1,0 +1,10 @@
+{
+  "appId": "id.kias.idiom",
+  "appName": "Kias Idiom",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0b1120"
+  }
+}

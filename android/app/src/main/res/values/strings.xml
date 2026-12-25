@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kias Idiom</string>
+    <string name="title_activity_main">Kias Idiom</string>
+    <string name="package_name">id.kias.idiom</string>
+    <string name="custom_url_scheme">id.kias.idiom</string>
+</resources>
